@@ -225,21 +225,26 @@ to{transform:translateY(-200px);}
 
 }
 .photo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 60px 0;
+    display:flex;
+    justify-content:center;
+    margin:80px 0;
 }
+
+.photo img{
+    width:420px;
+    height:520px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
 figure{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+    text-align:center;
 }
+
 figcaption{
-    margin-top: 15px;
-    color: white;
-    font-size: 28px;
-    font-weight: bold;
-    font-family: "Great Vibes", cursive;
+    margin-top:20px;
+    font-size:28px;
+    color:white;
+    font-family:"Great Vibes", cursive;
 }
